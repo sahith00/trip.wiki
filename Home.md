@@ -35,21 +35,28 @@ This targets all people who travel by car for vacations or other long distance t
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Log starting point and ending point screen
+* Screen that shows all nearby gas stations
+* Screen that shows all nearby hotels
+* Screen that shows all nearby restaurants
 
 #### External services
 * [list which APIs or external services will your app use?]
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * 3 Plain Views
 * View Controllers
-  * [list all view controllers you will need]
+  * Gas Station View Controller
+  * Hotel View Controller
+  * Restaurant View Controller
+  * Trip View Controller
 * Other Classes
-  * [list any other classes you will need]
+  * Yelp Helper
+  * Business Class
 
-#### Data models
-* [list all Parse data models your app will need]
+#### No Data models
+
 
 [Back to top ^](#)
 
