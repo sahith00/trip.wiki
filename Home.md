@@ -20,10 +20,10 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+The goal of this app is to make planning a trip easier. This app would rid the user of the struggle to stop and look for places to eat or to sleep or to fill up gas. 
 
 #### Audience
-[who is this app targeting?]
+This targets all people who travel by car for vacations or other long distance trips
 
 #### Experience
 [how will your users interact with this app?]
