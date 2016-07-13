@@ -26,7 +26,7 @@ The goal of this app is to make planning a trip easier. This app would rid the u
 This targets all people who travel by car for vacations or other long distance trips
 
 #### Experience
-[how will your users interact with this app?]
+Users will enter a starting point and ending point. With these two, the app will determine a route to take and show gas stations near the route in one tab, hotels near the route in another tab, and restaurants near the route in the last
 
 [Back to top ^](#)
 
@@ -41,7 +41,9 @@ This targets all people who travel by car for vacations or other long distance t
 * Screen that shows all nearby restaurants
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Google Maps SDK for iOS
+* Yelp API
+* Google Maps Direction API
 
 #### Views, View Controllers, and other Classes
 * Views
