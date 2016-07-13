@@ -69,24 +69,33 @@ Users will enter a starting point and ending point. With these two, the app will
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Think of app idea
+* Look at APIs for app idea
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Get APIs to work
+* Have almost MVP ready
+* Take inputs from user and process them onto each map
+* Find out a way to retrieve nearby gas stations, hotels, and restaurants
 
 #### Week 3
-* [goals for the week]
-
+* Have MVP ready
+* Work on UI/ add colors
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Make functionality easier and smooth
+* Make sure routes provide accurate data
+* Make sure nearby places are close enough to route
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Polish app
+* Work on UI
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Polish UI and functionality
+* Create Apple Developer Account
+* Submit to App Store
 
 [Back to top ^](#)
