@@ -82,6 +82,7 @@ _finishing a usable build_
 #### Week 3
 * Have MVP ready
 * Work on UI/ add colors
+
 #### Week 4
 * Make functionality easier and smooth
 * Make sure routes provide accurate data
